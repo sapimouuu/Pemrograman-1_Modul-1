@@ -16,4 +16,6 @@ int main(){
     printf("Sisi C = %d cm\n", alas);
     printf("Keliling = %d cm\n", keliling);
     printf("Luas = %d cm\n", luas);
+
+    return 0;
 } 
